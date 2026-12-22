@@ -18,6 +18,20 @@ const galleryPhotos = [
   { file: "property-cleanup-prep.png", caption: "Property Cleanup Prep" },
   { file: "bulky-item-pickup.png", caption: "Bulky Item Pickup" },
   { file: "property-prep-blind-removal.jpeg", caption: "Property Prep Blind Removal", contain: true },
+  { file: "anaheim-hills-junk-removal.jpg", caption: "Anaheim Hills Junk Removal" },
+  { file: "orange-county-junk-removal.jpg", caption: "Orange County Junk Removal" },
+  { file: "anaheim-junk-removal-before-after.jpg", caption: "Anaheim Junk Removal Before and After", contain: true },
+  { file: "long-beach-parking-garage-clean-out.jpg", caption: "Long Beach Parking Garage Clean Out", contain: true },
+  { file: "long-beach-property-clean-out.jpg", caption: "Long Beach Property Clean Out", contain: true },
+  { file: "anaheim-hills-garage-clean-out.jpg", caption: "Anaheim Hills Garage Clean Out" },
+  { file: "garage-property-cleanout.jpg", caption: "Garage Property Cleanout" },
+  { file: "bloomington-garage-clean-out.jpg", caption: "Bloomington Garage Clean Out" },
+  { file: "los-angeles-apartment-clean-out.jpg", caption: "Los Angeles Apartment Clean Out" },
+  { file: "bloomington-property-clean-out.jpg", caption: "Bloomington Property Clean Out", contain: true },
+  { file: "property-clean-out-before-after.jpg", caption: "Property Clean Out Before and After" },
+  { file: "deck-removal-property-cleanup.jpg", caption: "Deck Removal and Property Cleanup" },
+  { file: "ranch-clean-out-junk-hauling.jpg", caption: "Ranch Clean Out and Junk Hauling" },
+  { file: "junk-hauling-container-sizes.jpg", caption: "Junk Hauling Container Sizes" },
 ]
 
 const breadcrumbSchema = {
