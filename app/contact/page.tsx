@@ -190,7 +190,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-bold text-lg mb-1 group-hover:text-gold transition-colors duration-300">Fast Response</h3>
                     <p className="text-gray-600">
-                      We respond to all inquiries within 24 hours, usually much faster.
+                      We respond to all inquiries within minutes.
                     </p>
                   </div>
                 </div>
