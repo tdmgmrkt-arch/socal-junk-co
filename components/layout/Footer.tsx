@@ -154,14 +154,6 @@ export default function Footer() {
               ))}
             </div>
           </div>
-          <div className="mt-4 text-center">
-            <p className="text-gray-400 text-sm">
-              Designed &amp; Developed by{" "}
-              <a href="https://tdmarketinggroup.com/" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
-                TD Marketing Group
-              </a>
-            </p>
-          </div>
         </div>
       </div>
     </footer>
