@@ -13,7 +13,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    details: ["(310) 218-7822", "(714) 717-2613"],
+    details: ["(310) 218-7822"],
     link: "tel:+13102187822"
   },
   {
@@ -150,12 +150,6 @@ export default function ContactPage() {
                         >
                           (310) 218-7822
                         </a>
-                        <a
-                          href="tel:+17147172613"
-                          className="text-gray-700 hover:text-gold transition-colors text-sm font-medium"
-                        >
-                          (714) 717-2613
-                        </a>
                       </div>
                     ) : info.link ? (
                       <a
@@ -238,13 +232,6 @@ export default function ContactPage() {
                   >
                     <Phone className="h-6 w-6" />
                     (310) 218-7822
-                  </a>
-                  <a
-                    href="tel:+17147172613"
-                    className="inline-flex items-center gap-2 text-2xl font-bold text-gold hover:text-gold-dark transition-all duration-300 hover:translate-x-1"
-                  >
-                    <Phone className="h-6 w-6" />
-                    (714) 717-2613
                   </a>
                 </div>
               </div>

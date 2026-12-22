@@ -110,9 +110,6 @@ export default function Footer() {
                   <a href="tel:+13102187822" className="text-gray-400 hover:text-white transition-colors">
                     (310) 218-7822
                   </a>
-                  <a href="tel:+17147172613" className="text-gray-400 hover:text-white transition-colors">
-                    (714) 717-2613
-                  </a>
                 </div>
               </li>
               <li className="flex items-start gap-2">

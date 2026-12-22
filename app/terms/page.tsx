@@ -275,7 +275,7 @@ export default function TermsPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="text-gray-700 mb-2"><strong>SoCal Junk Co</strong></p>
                 <p className="text-gray-700 mb-2">Email: <a href="mailto:info@socaljunk.net" className="text-gold hover:underline">info@socaljunk.net</a></p>
-                <p className="text-gray-700 mb-2">Phone: <a href="tel:+13102187822" className="text-gold hover:underline">(310) 218-7822</a> or <a href="tel:+17147172613" className="text-gold hover:underline">(714) 717-2613</a></p>
+                <p className="text-gray-700 mb-2">Phone: <a href="tel:+13102187822" className="text-gold hover:underline">(310) 218-7822</a></p>
                 <p className="text-gray-700">Location: Anaheim, CA</p>
               </div>
             </div>

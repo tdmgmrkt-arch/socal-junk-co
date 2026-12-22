@@ -93,7 +93,7 @@ const jsonLd = {
       logo: "https://socaljunkco.com/socaljunkcologo.png",
       description: "Professional junk removal and hauling services in Anaheim and throughout Southern California. Fast, reliable, eco-friendly junk removal for residential and commercial properties.",
       url: "https://socaljunkco.com",
-      telephone: ["(310) 218-7822", "(714) 717-2613"],
+      telephone: "(310) 218-7822",
       email: "info@socaljunk.net",
       address: {
         "@type": "PostalAddress",
