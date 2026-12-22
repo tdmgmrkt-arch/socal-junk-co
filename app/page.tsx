@@ -38,7 +38,7 @@ export default function Home() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-              Professional Junk Removal in{" "}
+              #1 Junk Removal in{" "}
               <span className="text-gold">Southern California</span>
             </h1>
             <p className="text-xl sm:text-2xl text-gray-300 mb-6">
