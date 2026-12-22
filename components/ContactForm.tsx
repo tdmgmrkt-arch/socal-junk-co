@@ -100,7 +100,7 @@ export default function ContactForm() {
         <MessageSquare className="h-5 w-5 text-gold flex-shrink-0 mt-0.5" />
         <p className="text-sm text-gray-700">
           For faster service, text photos of your items to{" "}
-          <a href="tel:+13102187822" className="font-semibold text-gold hover:underline">
+          <a href="sms:+13102187822" className="font-semibold text-gold hover:underline">
             (310) 218-7822
           </a>{" "}
           after submitting.
