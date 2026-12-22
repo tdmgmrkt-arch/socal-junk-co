@@ -258,6 +258,20 @@ export default function Home() {
               </CardContent>
             </Card>
           </div>
+
+          <div className="text-center mt-12">
+            <Button asChild size="lg" variant="outline" className="border-2 border-gold text-gold hover:bg-gold hover:text-black bg-transparent">
+              <a
+                href="https://g.page/r/CX1mJep5os9uEBM/review"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2"
+              >
+                <Star className="h-5 w-5" />
+                Leave us a Review
+              </a>
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -397,119 +411,6 @@ export default function Home() {
                 </Card>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 sm:py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-black mb-4">
-              What Our Customers Say
-            </h2>
-            <div className="flex justify-center gap-1 mb-4">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="h-6 w-6 fill-gold text-gold" />
-              ))}
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card className="group border-2 border-gray-200 hover:border-gold transition-all duration-300 hover:shadow-xl bg-white">
-              <CardHeader>
-                <div className="flex justify-between items-start mb-3">
-                  <div className="flex gap-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 fill-gold text-gold" />
-                    ))}
-                  </div>
-                  <div className="flex items-center gap-1 bg-green-50 px-2 py-1 rounded-full">
-                    <BadgeCheck className="h-4 w-4 text-green-600" />
-                    <span className="text-xs font-medium text-green-700">Verified</span>
-                  </div>
-                </div>
-                <CardTitle className="text-xl">Fast and Professional Service</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <CardDescription className="text-base text-gray-700 leading-relaxed italic mb-4">
-                  "The team arrived on time and removed all our old furniture in under an hour. Very professional and courteous. They even swept up afterwards! Highly recommend!"
-                </CardDescription>
-                <div className="border-t pt-3">
-                  <p className="text-sm font-semibold text-gray-900">Sarah Martinez</p>
-                  <p className="text-xs text-gray-500">Homeowner • Anaheim, CA</p>
-                  <p className="text-xs text-gray-400 mt-1">January 15, 2024</p>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group border-2 border-gray-200 hover:border-gold transition-all duration-300 hover:shadow-xl bg-white">
-              <CardHeader>
-                <div className="flex justify-between items-start mb-3">
-                  <div className="flex gap-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 fill-gold text-gold" />
-                    ))}
-                  </div>
-                  <div className="flex items-center gap-1 bg-green-50 px-2 py-1 rounded-full">
-                    <BadgeCheck className="h-4 w-4 text-green-600" />
-                    <span className="text-xs font-medium text-green-700">Verified</span>
-                  </div>
-                </div>
-                <CardTitle className="text-xl">Excellent Value & Service</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <CardDescription className="text-base text-gray-700 leading-relaxed italic mb-4">
-                  "Fair and transparent pricing with no surprises. They beat two other quotes and did an excellent job clearing out our garage. Will definitely use again!"
-                </CardDescription>
-                <div className="border-t pt-3">
-                  <p className="text-sm font-semibold text-gray-900">Michael Thompson</p>
-                  <p className="text-xs text-gray-500">Business Owner • Orange, CA</p>
-                  <p className="text-xs text-gray-400 mt-1">December 8, 2023</p>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group border-2 border-gray-200 hover:border-gold transition-all duration-300 hover:shadow-xl bg-white">
-              <CardHeader>
-                <div className="flex justify-between items-start mb-3">
-                  <div className="flex gap-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 fill-gold text-gold" />
-                    ))}
-                  </div>
-                  <div className="flex items-center gap-1 bg-green-50 px-2 py-1 rounded-full">
-                    <BadgeCheck className="h-4 w-4 text-green-600" />
-                    <span className="text-xs font-medium text-green-700">Verified</span>
-                  </div>
-                </div>
-                <CardTitle className="text-xl">Environmentally Responsible</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <CardDescription className="text-base text-gray-700 leading-relaxed italic mb-4">
-                  "I love that they recycle and donate items instead of just hauling everything to the dump. They told me exactly where my old couch was donated. Responsible and reliable!"
-                </CardDescription>
-                <div className="border-t pt-3">
-                  <p className="text-sm font-semibold text-gray-900">Jennifer Lopez</p>
-                  <p className="text-xs text-gray-500">Property Manager • Fullerton, CA</p>
-                  <p className="text-xs text-gray-400 mt-1">February 22, 2024</p>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-
-          <div className="text-center mt-12">
-            <Button asChild size="lg" variant="outline" className="border-2 border-gold text-gold hover:bg-gold hover:text-white">
-              <a
-                href="https://g.page/r/CX1mJep5os9uEBM/review"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2"
-              >
-                <Star className="h-5 w-5" />
-                Leave us a Review
-              </a>
-            </Button>
           </div>
         </div>
       </section>
