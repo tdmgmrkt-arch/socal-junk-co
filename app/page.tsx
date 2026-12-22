@@ -39,10 +39,10 @@ export default function Home() {
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
               #1 Junk Removal in{" "}
-              <span className="text-gold">Southern California</span>
+              <span className="text-gold">Anaheim, Orange County &amp; Surrounding Areas</span>
             </h1>
             <p className="text-xl sm:text-2xl text-gray-300 mb-6">
-              Fast, reliable, and eco-friendly junk hauling services for your home or business.
+              Fast, affordable, and family-owned junk hauling. Same-day or next-day service available. Get a free, no-hassle quote in minutes for residential homes or businesses.
             </p>
 
             {/* Key Features */}
