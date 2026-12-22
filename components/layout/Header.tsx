@@ -72,7 +72,7 @@ export default function Header() {
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex lg:items-center lg:gap-8">
+            <div className="hidden lg:flex lg:items-center lg:gap-5 xl:gap-8">
               {navigation.map((item) => (
                 <Link key={item.name}
                   href={item.href}
@@ -81,7 +81,15 @@ export default function Header() {
                   {item.name}
                 </Link>
               ))}
-              <Button asChild size="lg" className="ml-4">
+              <a
+                href="tel:+13102187822"
+                className="flex items-center gap-2 text-white hover:text-gold font-semibold transition-colors duration-200 whitespace-nowrap"
+                aria-label="Call (310) 218-7822"
+              >
+                <Phone className="h-5 w-5 text-gold" />
+                <span className="hidden xl:inline">(310) 218-7822</span>
+              </a>
+              <Button asChild size="lg" className="ml-1">
                 <Link href="/contact">Get Free Quote</Link>
               </Button>
             </div>
@@ -117,7 +125,15 @@ export default function Header() {
                 {item.name}
               </Link>
             ))}
-            <div className="pt-4">
+            <a
+              href="tel:+13102187822"
+              className="flex items-center gap-3 px-4 py-3 rounded-md text-base font-semibold text-gold hover:bg-gray-800 transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <Phone className="h-5 w-5" />
+              (310) 218-7822
+            </a>
+            <div className="pt-1">
               <Button asChild size="lg" className="w-full">
                 <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
                   Get Free Quote
