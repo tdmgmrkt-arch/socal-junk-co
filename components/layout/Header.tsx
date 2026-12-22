@@ -26,14 +26,14 @@ export default function Header() {
       <div className="bg-linear-to-r from-gray-50 to-white text-gray-800 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-3">
-            <div className="flex items-center gap-6 md:gap-8">
+            <div className="flex items-center gap-3 sm:gap-6 md:gap-8">
               <a href="tel:+13102187822"
                 className="flex items-center gap-2 text-sm font-medium hover:text-gold transition-all duration-200 group"
               >
                 <div className="p-1.5 rounded-full bg-gold/10 group-hover:bg-gold/20 transition-colors">
                   <Phone className="h-3.5 w-3.5 text-gold" />
                 </div>
-                <span className="hidden sm:inline">(310) 218-7822</span>
+                <span className="whitespace-nowrap">(310) 218-7822</span>
               </a>
               <div className="hidden sm:block h-4 w-px bg-gray-300"></div>
               <a href="mailto:info@socaljunk.net"
