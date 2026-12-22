@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import ContactForm from "@/components/ContactForm"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Truck, Recycle, Clock, DollarSign, CheckCircle, Star, Phone, ArrowRight, Sparkles, Shield, BadgeCheck, Users } from "lucide-react"
@@ -62,7 +63,7 @@ export default function Home() {
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="xl" className="text-lg">
-                <Link href="/contact">Get Free Quote</Link>
+                <a href="#quote">Get Free Quote</a>
               </Button>
               <Button asChild size="xl" variant="outline" className="text-lg bg-transparent text-white border-white hover:bg-white hover:text-black">
                 <a href="tel:+13102187822" className="flex items-center gap-2">
@@ -80,6 +81,61 @@ export default function Home() {
               </div>
               <span className="text-gray-300">•</span>
               <span className="text-sm text-gray-300">Mon-Fri: 7AM-7PM • Sat-Sun: 8AM-5PM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Quick Quote Form */}
+      <section id="quote" className="py-16 sm:py-24 bg-gray-50 scroll-mt-32">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            {/* Left Column - Info */}
+            <div>
+              <h2 className="text-3xl sm:text-4xl font-bold text-black mb-4">
+                Get Your <span className="text-gold">Free Quote</span> in Minutes
+              </h2>
+              <p className="text-lg text-gray-700 mb-8">
+                Tell us what you need removed and we'll get back to you with a free, no-obligation quote.
+              </p>
+
+              <ul className="space-y-4 mb-8">
+                <li className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-gold flex-shrink-0" />
+                  <span className="text-gray-800 font-medium">Free, no-obligation estimates</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-gold flex-shrink-0" />
+                  <span className="text-gray-800 font-medium">Same-day and next-day service available</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-gold flex-shrink-0" />
+                  <span className="text-gray-800 font-medium">Upfront pricing with no hidden fees</span>
+                </li>
+              </ul>
+
+              <div className="p-5 bg-white rounded-lg border-2 border-gray-200">
+                <p className="text-gray-700 mb-2">Prefer to talk? Call or text us:</p>
+                <a
+                  href="tel:+13102187822"
+                  className="inline-flex items-center gap-2 text-2xl font-bold text-gold hover:text-gold-dark transition-colors"
+                >
+                  <Phone className="h-6 w-6" />
+                  (310) 218-7822
+                </a>
+              </div>
+            </div>
+
+            {/* Right Column - Form */}
+            <div>
+              <Card className="border-2 border-gray-200 hover:border-gold transition-all duration-300 shadow-lg hover:shadow-2xl">
+                <CardHeader className="bg-gradient-to-r from-gray-50 to-white">
+                  <CardTitle className="text-2xl text-gray-900">Get Your Free Quote</CardTitle>
+                </CardHeader>
+                <CardContent className="pt-6">
+                  <ContactForm />
+                </CardContent>
+              </Card>
             </div>
           </div>
         </div>
